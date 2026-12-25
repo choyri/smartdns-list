@@ -10,7 +10,6 @@
 1500026601.vodplayer.wxamedia.com
 17un.com
 1kxun.mobi
-1rtb.com
 26zsd.cn
 2cnt.net
 3gmimo.com
@@ -30,7 +29,6 @@
 95558000.com
 99click.com
 99youmeng.com
-a.market.xiaomi.com
 a0.app.xiaomi.com
 a3p4.net
 acs86.com
@@ -118,7 +116,6 @@ adhouyi.com
 adimg.uve.weibo.com
 adinall.com
 adinfuse.com
-adintl.cn
 adirects.com
 adition.com
 adjust.cn
@@ -269,7 +266,6 @@ adx-saas.advlion.com
 adx-strategy-api-cn.statisticslinks.com
 adx.ads.heytapmobi.com
 adx.ads.oppomobile.com
-adx.adwangmai.com
 adx.anythinktech.com
 adx.appsdk.com.cn
 adx.sogaha.cn
@@ -1061,7 +1057,6 @@ tx-ad.a.yximgs.com
 tytx.m.cn.miaozhen.com
 uapi.ads.heytapmobi.com
 uberads.com
-ubixioe.com
 ueadlian.com
 uerzyr.cn
 ugdtimg.com
@@ -1166,7 +1161,6 @@ xy.com
 yadro.ru
 yandui.com
 yengo.com
-yfanads.com
 yigao.com
 yijifen.com
 yinooo.com
@@ -1199,7 +1193,6 @@ zcdsp.com
 zedo.com
 zemanta.com
 zeus.ad.xiaomi.com
-zhangyuyidong.cn
 zhidian3g.cn
 zhiziyun.com
 zhjfad.com
