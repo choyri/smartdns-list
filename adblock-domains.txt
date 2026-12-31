@@ -997,6 +997,8 @@ social-touch.com
 somecoding.com
 sponsorpay.com
 ssapi.anythinktech.com
+ssp-sdk-api.jiguang.cn
+ssp-sdk-status.jiguang.cn
 ssp.cloooud.com
 stargame.com
 startapp.com
